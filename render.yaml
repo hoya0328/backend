@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: twin-caravan-backend
+    runtime: python
+    plan: free
+    branch: deploy
+    buildCommand: bash scripts/render-build.sh
+    startCommand: bash scripts/render-start.sh
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: AI_PROVIDER
+        value: template
+      - key: AI_INTERNAL_KEY
+        generateValue: true
+      # Vercel 주소가 정해지면 대시보드에서 입력 (예: https://twin-caravan.vercel.app)
+      - key: FRONTEND_ORIGIN
+        sync: false
