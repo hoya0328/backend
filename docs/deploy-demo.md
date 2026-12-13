@@ -2,6 +2,14 @@
 
 링크만 누르면 누구나 쓸 수 있는 시연용 배포입니다. 비용 0원, API 키 없음(템플릿 AI).
 
+## 현재 배포 (2026-12-13)
+
+- 화면: https://twin-caravan.vercel.app (Vercel 프로젝트 `twin-caravan`, hoya0328)
+- 백엔드: https://twin-caravan-backend.onrender.com (Render Blueprint `twin-caravan`, `deploy` 브랜치)
+- 두 곳 모두 GitHub 앱 없이 연결해서 **push해도 자동 배포되지 않습니다.**
+  - 백엔드 반영: Render → 서비스 → **Manual Deploy → Deploy latest commit**
+  - 화면 반영: `frontend` 폴더에서 `npx vercel deploy --prod` (이 PC에 CLI 로그인·프로젝트 연결 완료)
+
 | 부분 | 호스팅 | 저장소 · 브랜치 |
 |---|---|---|
 | 화면 (frontend) | Vercel Hobby | `hoya0328/frontend` · `main` (코드 수정 없음) |
